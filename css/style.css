@@ -1,0 +1,22 @@
+:root {
+  --navy: #17243D;
+  --terracotta: #B85C38;
+  --cream: #F5F0E6;
+  --sand: #D9C8AA;
+  --white: #FFFFFF;
+  --radius: 12px;
+  --max-width: 900px;
+  --shadow: 0 4px 12px rgba(23, 36, 61, 0.12);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: var(--cream);
+  color: var(--navy);
+}
