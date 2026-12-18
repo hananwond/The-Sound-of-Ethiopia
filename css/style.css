@@ -234,3 +234,85 @@ main section:nth-of-type(4) > p {
     grid-template-columns: repeat(3, 1fr);
   }
 }
+
+table {
+  width: 100%;
+  border: none;
+  border-collapse: collapse;
+  background-color: var(--white);
+  margin: 1rem 0;
+}
+
+caption {
+  font-weight: 700;
+  padding-bottom: 0.5rem;
+}
+
+th,
+td {
+  border: 1px solid var(--sand);
+  padding: 0.6rem 0.75rem;
+  text-align: left;
+}
+
+th {
+  background-color: var(--navy);
+  color: var(--white);
+}
+
+tbody tr:nth-child(even) {
+  background-color: var(--cream);
+}
+
+tbody tr:hover {
+  background-color: var(--sand);
+}
+
+tfoot td {
+  font-weight: 700;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="number"],
+select,
+textarea {
+  display: block;
+  width: 100%;
+  max-width: 28rem;
+  padding: 0.6rem 0.8rem;
+  font: inherit;
+  color: var(--navy);
+  background-color: var(--white);
+  border: 1px solid var(--sand);
+  border-radius: 8px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 3px solid var(--terracotta);
+  outline-offset: 1px;
+  border-color: var(--terracotta);
+}
+
+button {
+  font: inherit;
+  padding: 0.6rem 1.25rem;
+  margin: 0.5rem 0.5rem 0 0;
+  border: none;
+  border-radius: 8px;
+  background-color: var(--navy);
+  color: var(--white);
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: var(--terracotta);
+}
+
+button:focus {
+  outline: 3px solid var(--terracotta);
+  outline-offset: 2px;
+}
