@@ -316,3 +316,50 @@ button:focus {
   outline: 3px solid var(--terracotta);
   outline-offset: 2px;
 }
+
+button,
+main section ul li,
+figure[id] {
+  transition: background-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+main section ul li:hover,
+figure[id]:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow);
+}
+
+button:hover {
+  transform: translateY(-2px);
+}
+
+input[type="radio"],
+input[type="checkbox"],
+input[type="range"] {
+  accent-color: var(--terracotta);
+}
+
+button[type="reset"] {
+  background-color: var(--cream);
+  color: var(--navy);
+  border: 1px solid var(--sand);
+}
+
+button[type="reset"]:hover {
+  background-color: var(--sand);
+  color: var(--navy);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  button,
+  main section ul li,
+  figure[id] {
+    transition: none;
+  }
+
+  main section ul li:hover,
+  figure[id]:hover,
+  button:hover {
+    transform: none;
+  }
+}
