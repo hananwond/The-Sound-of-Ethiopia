@@ -310,6 +310,7 @@ button {
 
 button:hover {
   background-color: var(--terracotta);
+  transform: translateY(-2px);
 }
 
 button:focus {
@@ -327,10 +328,6 @@ main section ul li:hover,
 figure[id]:hover {
   transform: translateY(-4px);
   box-shadow: var(--shadow);
-}
-
-button:hover {
-  transform: translateY(-2px);
 }
 
 input[type="radio"],
@@ -362,4 +359,27 @@ button[type="reset"]:hover {
   button:hover {
     transform: none;
   }
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid var(--sand);
+  margin: 2rem 0;
+}
+
+footer {
+  background-color: var(--navy);
+  color: var(--sand);
+  padding: 1.5rem 1rem;
+  text-align: center;
+  font-size: 0.95rem;
+}
+
+footer a:link,
+footer a:visited {
+  color: var(--white);
+}
+
+footer a:hover {
+  color: var(--sand);
 }
