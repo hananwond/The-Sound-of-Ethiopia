@@ -2,7 +2,7 @@
 
 A multi-page HTML site exploring six traditional Ethiopian musical instruments: Krar, Begena, Masinko, Embilta, Washint, and Kebero.
 
-Built with plain HTML (no CSS or JavaScript) for Web Programming I.
+Built with HTML and CSS, without JavaScript.
 
 ## What's Inside
 
